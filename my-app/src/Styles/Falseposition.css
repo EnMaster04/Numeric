@@ -1,0 +1,115 @@
+.falseposition-page {
+  padding: 20px;
+  min-height: 100vh;
+  background: #b6def5; /* สีพื้นหลังต่างออกมาหน่อย */
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Input Section */
+.falseposition-page .input-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 40px auto 0 auto;
+  text-align: center;
+}
+
+.falseposition-page .input-section h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.falseposition-page .input-section label {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.falseposition-page .input-section input {
+  margin-left: 10px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+/* Buttons */
+.falseposition-page .button-group {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.falseposition-page .button-group button {
+  margin: 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.falseposition-page .button-group button:first-child {
+  background: #28a745;
+  color: white;
+}
+
+.falseposition-page .button-group button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+/* Output */
+.falseposition-page .output-section {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Table & Graph Section */
+.falseposition-page .bottom-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.falseposition-page .table-section,
+.falseposition-page .graph-section {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.falseposition-page .table-section h3,
+.falseposition-page .graph-section h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.falseposition-page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.falseposition-page th,
+.falseposition-page td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+
+.falseposition-page th {
+  background: #f0f0f0;
+}
